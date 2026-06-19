@@ -1,9 +1,8 @@
-
+import Navbar
+ from "./modules/navbar/components/Navbar"
 
 const App = () => {
-  return (
-    <div>Moolsap clone</div>
-  )
+  return <Navbar />
 }
 
 export default App
